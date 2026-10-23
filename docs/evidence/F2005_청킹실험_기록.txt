@@ -1,0 +1,56 @@
+초록 주치의 F2005 청킹 설정 변경 및 복구 검증
+실행일: 2026-10-22
+증빙 출처: 실제 Git Bash 실행 결과를 사용자가 채팅에 전달한 내용 중 관련 부분 발췌
+
+[1. 기본 설정 — 변경 전]
+명령: python scripts/12_verify_external_index.py --plant-id 12963
+[F2004/F2005 실제 ChromaDB 확인]
+식물: 관음죽 (12963)
+메타데이터 전체: 217건
+plant_docs 전체 청크: 276건
+해당 식물 외부문서 청크: 3건
+출처별 청크: {'공공데이터 API 상세 응답': 1, '한국어 위키백과': 1, 'NC State Extension': 1}
+고유 외부문서: 3건
+
+[2. 청킹 설정 변경 — size=250, overlap=50]
+명령: python scripts/11_select_index_documents.py --chunk-size 250 --chunk-overlap 50
+[F2005] 청크 size=250 / overlap=50 / plant_docs만 증분 색인
+  ✓ [12963] NC State Extension | 관음죽(Rhapis excelsa) 관리 및 주요 해충 확인 사항 / 새 청크 2건, 이전 청크 1건
+  ✓ [12963] 관음죽 재배·관리 상세정보 / 새 청크 3건, 이전 청크 1건
+  ✓ [12963] 위키백과: 관음죽 / 새 청크 3건, 이전 청크 1건
+[색인 건수] plant_docs: 276 → 281 (차이 +5)
+[유지 확인] plant_meta: 217
+
+명령: python scripts/12_verify_external_index.py --plant-id 12963
+[F2004/F2005 실제 ChromaDB 확인]
+식물: 관음죽 (12963)
+메타데이터 전체: 217건
+plant_docs 전체 청크: 281건
+해당 식물 외부문서 청크: 8건
+출처별 청크: {'공공데이터 API 상세 응답': 3, '한국어 위키백과': 3, 'NC State Extension': 2}
+고유 외부문서: 3건
+
+[3. 기본 설정 복구 — size=500, overlap=80]
+명령: python scripts/11_select_index_documents.py
+[F2005] 청크 size=500 / overlap=80 / plant_docs만 증분 색인
+  ✓ [12963] NC State Extension | 관음죽(Rhapis excelsa) 관리 및 주요 해충 확인 사항 / 새 청크 1건, 이전 청크 2건
+  ✓ [12963] 관음죽 재배·관리 상세정보 / 새 청크 1건, 이전 청크 3건
+  ✓ [12963] 위키백과: 관음죽 / 새 청크 1건, 이전 청크 3건
+[색인 건수] plant_docs: 281 → 276 (차이 -5)
+[유지 확인] plant_meta: 217
+
+명령: python scripts/12_verify_external_index.py --plant-id 12963
+[F2004/F2005 실제 ChromaDB 확인]
+식물: 관음죽 (12963)
+메타데이터 전체: 217건
+plant_docs 전체 청크: 276건
+해당 식물 외부문서 청크: 3건
+출처별 청크: {'공공데이터 API 상세 응답': 1, '한국어 위키백과': 1, 'NC State Extension': 1}
+고유 외부문서: 3건
+
+[검증 요약]
+기본값(500/80): 전체 276청크, 관음죽 3청크
+변경값(250/50): 전체 281청크, 관음죽 8청크
+복구값(500/80): 전체 276청크, 관음죽 3청크
+기존 식물 메타데이터 217건 유지, 외부 원문 문서 3건 유지.
+참고: 이는 청크 설정 변경·반영·복구 검증으로, 검색 정확도 개선을 증명하는 시험은 아님.

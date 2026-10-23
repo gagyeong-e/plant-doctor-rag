@@ -1,0 +1,119 @@
+{
+  "timestamp_utc": "2026-10-23T01:32:58.786067+00:00",
+  "plant_id": "12963",
+  "plant_name": "관음죽",
+  "question": "관음죽을 수경재배하는데 잎끝이 갈색으로 변했어. 왜 그럴까?",
+  "extraction_source": "이전 F2003 실험 결과 재사용",
+  "extraction_cache_hit": true,
+  "selection_cache_hit": true,
+  "candidate_count": 7,
+  "selected_count": 3,
+  "discarded_count": 4,
+  "mandatory_target_document_ids": [
+    "ncsu:rhapis-excelsa:verified-facts-v1",
+    "nongsaro:12963:detail",
+    "wikipedia:ko:1079266"
+  ],
+  "selected": [
+    {
+      "document_id": "ncsu:rhapis-excelsa:verified-facts-v1",
+      "plant_id": "12963",
+      "plant_name": "관음죽",
+      "title": "NC State Extension | 관음죽(Rhapis excelsa) 관리 및 주요 해충 확인 사항",
+      "source_url": "https://plants.ces.ncsu.edu/plants/rhapis-excelsa/common-name/bamboo-palm/",
+      "reason": "수경재배 관련 일반 관리 주의사항 및 잎끝 갈변 관련 해충 여부 판단 참고에 유용"
+    },
+    {
+      "document_id": "nongsaro:12963:detail",
+      "plant_id": "12963",
+      "plant_name": "관음죽",
+      "title": "관음죽 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12963&menuId=PS00376",
+      "reason": "직접 관음죽 재배 관리 정보로 잎끝 갈변과 수경재배에서의 염분 영향 가능성에 대한 구체적 관리 포인트 제공"
+    },
+    {
+      "document_id": "wikipedia:ko:1079266",
+      "plant_id": "12963",
+      "plant_name": "관음죽",
+      "title": "위키백과: 관음죽",
+      "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%9D%8C%EC%A3%BD",
+      "reason": "식물의 일반 특성과 명칭 확인 및 기본 정보 제공, 후보 문서의 용어 이해에 도움"
+    }
+  ],
+  "discarded": [
+    {
+      "document_id": "nongsaro:13208:detail",
+      "plant_id": "13208",
+      "plant_name": "네오레겔리아",
+      "title": "네오레겔리아 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13208&menuId=PS00376",
+      "reason": "관련성 낮음"
+    },
+    {
+      "document_id": "nongsaro:14676:detail",
+      "plant_id": "14676",
+      "plant_name": "드라세나 '송오브자마이카'",
+      "title": "드라세나 '송오브자마이카' 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14676&menuId=PS00376",
+      "reason": "관련성 낮음"
+    },
+    {
+      "document_id": "nongsaro:14694:detail",
+      "plant_id": "14694",
+      "plant_name": "드라세나 '송오브인디아'",
+      "title": "드라세나 '송오브인디아' 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14694&menuId=PS00376",
+      "reason": "관련성 낮음"
+    },
+    {
+      "document_id": "nongsaro:14699:detail",
+      "plant_id": "14699",
+      "plant_name": "디지고데카",
+      "title": "디지고데카 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14699&menuId=PS00376",
+      "reason": "관련성 낮음"
+    }
+  ],
+  "chunk_size": 500,
+  "chunk_overlap": 80,
+  "index": {
+    "before_count": 276,
+    "after_count": 276,
+    "delta": 0,
+    "upserted_chunks": 3,
+    "documents": [
+      {
+        "document_id": "ncsu:rhapis-excelsa:verified-facts-v1",
+        "plant_id": "12963",
+        "title": "NC State Extension | 관음죽(Rhapis excelsa) 관리 및 주요 해충 확인 사항",
+        "source_type": "NC State Extension",
+        "source_url": "https://plants.ces.ncsu.edu/plants/rhapis-excelsa/common-name/bamboo-palm/",
+        "chunks": 1,
+        "previous_chunks": 1,
+        "removed_stale_chunks": 0
+      },
+      {
+        "document_id": "nongsaro:12963:detail",
+        "plant_id": "12963",
+        "title": "관음죽 재배·관리 상세정보",
+        "source_type": "공공데이터 API 상세 응답",
+        "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12963&menuId=PS00376",
+        "chunks": 1,
+        "previous_chunks": 1,
+        "removed_stale_chunks": 0
+      },
+      {
+        "document_id": "wikipedia:ko:1079266",
+        "plant_id": "12963",
+        "title": "위키백과: 관음죽",
+        "source_type": "한국어 위키백과",
+        "source_url": "https://ko.wikipedia.org/wiki/%EA%B4%80%EC%9D%8C%EC%A3%BD",
+        "chunks": 1,
+        "previous_chunks": 1,
+        "removed_stale_chunks": 0
+      }
+    ],
+    "plant_meta_count_unchanged": 217
+  },
+  "note": "기존 217개 상세 문서 색인은 보존하고, 이번에 프롬프트2로 선택한 문서만 새로 upsert했습니다. 기존에 전량 색인된 미선별 농사로 원문은 남아 있으므로 전체 plant_docs가 선택 문서만 담는다는 의미는 아닙니다. 전체 상담 모드에서는 해당 질문의 선택된 자체 문서 ID로 검색을 제한합니다."
+}

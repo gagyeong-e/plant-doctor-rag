@@ -1,0 +1,69 @@
+{
+  "plant_id": "12963",
+  "plant_name": "관음죽",
+  "candidate_count": 7,
+  "selected_count": 3,
+  "discarded_count": 4,
+  "selected_documents": [
+    {
+      "document_id": "nongsaro:12963:detail",
+      "plant_id": "12963",
+      "plant_name": "관음죽",
+      "title": "관음죽 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12963&menuId=PS00376",
+      "reason": "관음죽 재배·관리 상세정보로 염분 축적으로 인한 잎 끝 갈변 현상과 수경재배 관리 포인트를 직접 다룬다."
+    },
+    {
+      "document_id": "nongsaro:14676:detail",
+      "plant_id": "14676",
+      "plant_name": "드라세나 '송오브자마이카'",
+      "title": "드라세나 '송오브자마이카' 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14676&menuId=PS00376",
+      "reason": "드라세나 계열의 문서로 잎끝 갈변의 일반 원인(불소 화합물 독성 등)과 관리법이 제시되어 관음죽 관리의 비교 자료로 활용할 수 있다"
+    },
+    {
+      "document_id": "nongsaro:17749:detail",
+      "plant_id": "17749",
+      "plant_name": "무늬관음죽",
+      "title": "무늬관음죽 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=17749&menuId=PS00376",
+      "reason": "무늬관음죽은 관음죽의 변종으로 동일한 관리 이슈인 잎 끝 갈변 및 수분 관리 포인트를 포함한다."
+    }
+  ],
+  "discarded_documents": [
+    {
+      "document_id": "nongsaro:13208:detail",
+      "plant_id": "13208",
+      "plant_name": "네오레겔리아",
+      "title": "네오레겔리아 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=13208&menuId=PS00376",
+      "reason": "관련성 낮음"
+    },
+    {
+      "document_id": "nongsaro:14694:detail",
+      "plant_id": "14694",
+      "plant_name": "드라세나 '송오브인디아'",
+      "title": "드라세나 '송오브인디아' 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14694&menuId=PS00376",
+      "reason": "관련성 낮음"
+    },
+    {
+      "document_id": "nongsaro:14699:detail",
+      "plant_id": "14699",
+      "plant_name": "디지고데카",
+      "title": "디지고데카 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=14699&menuId=PS00376",
+      "reason": "관련성 낮음"
+    },
+    {
+      "document_id": "nongsaro:16036:detail",
+      "plant_id": "16036",
+      "plant_name": "종려방동사니",
+      "title": "종려방동사니 재배·관리 상세정보",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16036&menuId=PS00376",
+      "reason": "관련성 낮음"
+    }
+  ],
+  "source_note": "농사로 실내정원용 식물 gardenDtl API 응답을 사전 수집해 저장한 로컬 문서 풀에서 후보 검색",
+  "indexing_note": "현재는 후보 선별 결과만 기록. 선별 문서를 실제 색인 단계에 반영하는 작업은 다음 단계."
+}

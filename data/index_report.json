@@ -1,0 +1,8 @@
+{
+  "metadata_indexed": 217,
+  "document_chunks_indexed": 274,
+  "unique_document_plants": 217,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "chunk_size": 500,
+  "chunk_overlap": 80
+}

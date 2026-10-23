@@ -1,0 +1,117 @@
+{
+  "query": "햇빛이 잘 드는 곳에서 키울 식물",
+  "conditions": [
+    "밝은 햇빛 환경"
+  ],
+  "indexed_candidates": 217,
+  "index_records": 217,
+  "matched_total": 212,
+  "results": [
+    {
+      "plant_id": "19462",
+      "name": "아왜나무",
+      "scientific_name": "Viburnum odoratissimum var. awabuki",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19462&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "16035",
+      "name": "종려죽",
+      "scientific_name": "Rhapis humilis",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=16035&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "19717",
+      "name": "스파티필룸",
+      "scientific_name": "Spathiphyllum wallisii",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19717&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "낮은 광도(300~800 Lux),중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "12972",
+      "name": "구즈마니아",
+      "scientific_name": "Guzmania lingulata",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=12972&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "15828",
+      "name": "벤자민고무나무 '킹'",
+      "scientific_name": "Ficus benjamina 'King'",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=15828&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "낮은 광도(300~800 Lux),중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "19718",
+      "name": "스파티필룸 (광엽)",
+      "scientific_name": "Spathiphyllum 'Clevelandii'",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19718&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "낮은 광도(300~800 Lux),중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "19459",
+      "name": "아펠란드라",
+      "scientific_name": "Aphelandra squarrosa",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=19459&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    },
+    {
+      "plant_id": "15831",
+      "name": "벵갈고무나무",
+      "scientific_name": "Ficus benghalensis",
+      "source_url": "https://www.nongsaro.go.kr/portal/ps/psz/psza/contentSub.ps?cntntsNo=15831&menuId=PS00376",
+      "reasons": [
+        {
+          "condition": "밝은 햇빛 환경",
+          "field_label": "광량",
+          "source_value": "중간 광도(800~1,500 Lux),높은 광도(1,500~10,000 Lux)"
+        }
+      ]
+    }
+  ],
+  "message": "",
+  "note": "관리 추천은 봄·여름의 흙 재배 기준 정보이며, 수경재배에 그대로 적용할 수 없어요."
+}

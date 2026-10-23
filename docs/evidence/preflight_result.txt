@@ -1,0 +1,14 @@
+=== 초록 주치의 최종 QA 사전점검 (읽기 전용) ===
+[PASS] 핵심 파일 존재 — 모두 있음
+[PASS] Python 문법 검사 — 정상 40개
+[PASS] 식물 메타데이터 수·ID 중복 — 레코드 217건 / 고유 ID 217건
+[PASS] 농사로 상세 문서 — 217건
+[PASS] ChromaDB 컬렉션 — plant_meta=217, plant_docs=276
+[PASS] 관음죽 외부 출처 종류 — NC State Extension, 공공데이터 API 상세 응답, 한국어 위키백과
+[CHECK] 실제 .env 파일 — 로컬에서만 보관, 최종 ZIP에 제외
+[PASS] .gitignore — .env / .venv 제외 규칙 확인
+[CHECK] 수동 필수 QA — 식물별 대화 복원, 검색→상담 연결, 키/색인 누락, 무인용 안내, 출처 권리조건 확인
+
+=== 요약 ===
+PASS: 7 CHECK: 2 FAIL: 0
+이 스크립트는 코드를 고치거나 색인을 다시 만들지 않습니다.

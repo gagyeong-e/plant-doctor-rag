@@ -1,0 +1,27 @@
+{
+  "audited_at_utc": "2026-10-21T07:46:02.887509+00:00",
+  "metadata_rows": 217,
+  "unique_metadata_ids": 217,
+  "document_rows": 217,
+  "unique_linked_plant_ids": 217,
+  "duplicate_metadata_ids": [],
+  "missing_doc_plant_ids": [],
+  "docs_with_unknown_plant_id": [],
+  "docs_missing_source_url": 0,
+  "docs_le_50_char": 60,
+  "docs_le_100_char": 93,
+  "median_text_chars": 146,
+  "doc_field_counts": {
+    "dlthtsManageInfo": 65,
+    "etcEraInfo": 38,
+    "fncltyInfo": 129,
+    "frtlzrInfo": 202,
+    "managelevelCodeNm": 188,
+    "prpgtEraInfo": 29,
+    "soilInfo": 70,
+    "speclmanageInfo": 69,
+    "toxctyInfo": 48
+  },
+  "pass_metadata_100": true,
+  "pass_linked_docs_100": true
+}
